@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "b",
+      "password": "$2b$08$c76z2n7s1auIjwNscPKOj.r5q7l7ZHpK1Cff.grDk/npFQCah8Vey",
+      "sessionToken": null
+    },
+    {
+      "id": 2,
+      "username": "Basil",
+      "password": "$2b$08$Nb9TWOWcgqQeYHzjsg2aoePqPOo2g7/6uLTX5D23ivftWl6YCJu92",
+      "sessionToken": null
+    },
+    {
+      "id": 3,
+      "username": "soso",
+      "password": "$2b$08$0dbOSDalNzSFRz9Q53WkweWrKMcNhqw5YgsWpiZ7uiC6d4qIVwyXK",
+      "sessionToken": null
+    },
+    {
+      "id": 4,
+      "username": "moamen.ja",
+      "password": "$2b$08$BouH3i1TxDS4ChKu/1KMKeheK6.Pmfro7Y./z87Xdmeg4iwV37mnC",
+      "sessionToken": "45d24e08be7da7ecec7e93f391aac33e"
+    }
+  ],
+  "carts": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "product": "Apple",
+      "quantity": 5,
+      "price": 10
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "product": "Banana",
+      "quantity": 4,
+      "price": 12
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "product": "palms",
+      "quantity": 4,
+      "price": 13
+    },
+    {
+      "id": 4,
+      "user_id": 2,
+      "product": "Apple",
+      "quantity": 5,
+      "price": 10
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "product": "Meat",
+      "quantity": 2,
+      "price": 120
+    },
+    {
+      "id": 6,
+      "user_id": 2,
+      "product": "Bread",
+      "quantity": 3,
+      "price": 10
+    },
+    {
+      "id": 7,
+      "user_id": 3,
+      "product": "messi",
+      "quantity": 29,
+      "price": 21.06
+    }
+  ],
+  "_meta": {
+    "nextUserId": 5,
+    "nextCartId": 8
+  }
+}

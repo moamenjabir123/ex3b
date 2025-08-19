@@ -1,0 +1,61 @@
+<!--
+  main.html
+Authors: [moamen jaber ID:322836354 ,mohamed nasser ID:211580634 ]
+
+  Description:
+  Main shopping cart page for the dynamic user-adapted shopping site.
+  Allows authenticated users to view, add, update, and delete personal cart items.
+  Includes a logout button and real-time total price calculation.
+  Fully responsive and styled with Bootstrap.
+-->
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Cart</title>
+  <!-- Bootstrap CSS for professional styling and responsiveness -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+  <!-- -------------------- Navbar -------------------- -->
+  <nav class="navbar navbar-dark bg-primary mb-4">
+    <div class="container-fluid">
+      <span class="navbar-brand">My Shopping Cart</span>
+      <!-- Logout button -->
+      <button id="logoutBtn" class="btn btn-outline-light">Logout</button>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <!-- -------------------- Add Item Form -------------------- -->
+    <form id="cartForm" class="row g-2 mb-3">
+      <div class="col">
+        <input type="text" name="product" class="form-control" placeholder="Product" required>
+      </div>
+      <div class="col">
+        <input type="number" name="quantity" class="form-control" placeholder="Quantity" required>
+      </div>
+      <div class="col">
+        <input type="number" step="0.01" name="price" class="form-control" placeholder="Price" required>
+      </div>
+      <div class="col-auto">
+        <button class="btn btn-success">Add</button>
+      </div>
+    </form>
+
+    <!-- -------------------- Cart Items List -------------------- -->
+    <ul id="cartList" class="list-group shadow-sm mb-2"></ul>
+
+    <!-- -------------------- Total Price -------------------- -->
+    <h5>Total: ₪<span id="totalPrice">0.00</span></h5>
+  </div>
+
+  <!-- Client-side JavaScript for managing cart, calculating totals, and logout -->
+  <script src="script.js"></script>
+</body>
+</html>

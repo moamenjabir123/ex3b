@@ -1,0 +1,27 @@
+{
+  "name": "ex3b",
+  "version": "1.0.0",
+  "description": "User-friendly dynamic website",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ahmadsh64/ex3b.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ahmadsh64/ex3b/issues"
+  },
+  "homepage": "https://github.com/Ahmadsh64/ex3b#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.2.0",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "sqlite3": "^5.1.7"
+  }
+}
